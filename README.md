@@ -39,3 +39,6 @@ Ouvrir `pricer_autocall.py` dans Google Colab (ou le lancer avec `python pricer_
 ```bash
 pip install yfinance pandas numpy matplotlib
 ```
+Ce projet a été réalisé dans un but d'apprentissage, avec l'aide d'un assistant IA (Claude)
+pour la conception et l'écriture du code. J'ai exécuté le code, analysé les résultats
+et rédigé ce document.
